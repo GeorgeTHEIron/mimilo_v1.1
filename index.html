@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiMilo - Натуральное мыло ручной работы</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="nav-inner">
+            <div class="nav-links nav-links--left">
+                <a href="#collection" class="nav-link">Коллекция</a>
+                <a href="#history" class="nav-link">История</a>
+            </div>
+            <a href="#" class="nav-logo">MiMilo</a>
+            <div class="nav-links nav-links--right">
+                <a href="#principles" class="nav-link">Принципы</a>
+                <a href="#radianceSet" class="nav-link">Набор Сияние</a>
+                <a href="#order" class="nav-basket" aria-label="Корзина">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <path d="M16 10a4 4 0 01-8 0"/>
+                    </svg>
+                </a>
+            </div>
+            <!-- Бургер для мобильных -->
+            <button class="nav-burger" aria-label="Меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+        <!-- Мобильное меню -->
+        <div class="mobile-menu">
+            <a href="#collection" class="mobile-link">Коллекция</a>
+            <a href="#history" class="mobile-link">История</a>
+            <a href="#principles" class="mobile-link">Принципы</a>
+            <a href="#radianceSet" class="mobile-link">Набор Сияние</a>
+            <a href="#order" class="mobile-link">Заказать</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- СЕКЦИЯ 1: ГЕРОЙ -->
+        <section class="s-1 reveal">
+            <div class="hero-images">
+                <div class="hero-img-right">
+                    <img src="images/14.jpg" alt="MiMilo мыло">
+                    <div class="watermark">
+                        <img src="images/4.png" alt="">
+                    </div>
+                </div>
+                <div class="hero-img-mini">
+                    <img src="images/3.jpg" alt="">
+                </div>
+                <p class="hero-text">Мягко.<br>Чисто.<br>Гипо&shy;аллер&shy;генно.</p>
+            </div>
+            <div class="hero-copy">
+                <p class="hero-tagline">
+                    Любовь к себе начинается с мыла <span>MiMilo</span><br>
+                    100% натуральное мыло ручной работы
+                </p>
+                <div class="hero-body-img">
+                    <img src="images/Body.svg" alt="">
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 2: КОЛЛЕКЦИЯ -->
+        <section id="collection" class="s-2 reveal">
+            <div class="section-label">
+                <span class="section-line"></span>
+                <span>коллекция</span>
+            </div>
+
+            <div class="slider-wrapper">
+                <button class="slider-btn prev" aria-label="Назад">&#10094;</button>
+
+                <div class="slider-viewport">
+                    <div class="slider-track">
+                        <div class="slide">
+                            <img src="images/5.jpg" alt="Роза и кардамон">
+                            <div class="slide-info">
+                                <p>Роза и кардамон<br><strong>520 ₽</strong></p>
+                                <button class="add-btn" aria-label="Добавить в корзину">+</button>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="images/6.jpg" alt="Овсяное с отрубями">
+                            <div class="slide-info">
+                                <p>Овсяное с отрубями<br><strong>450 ₽</strong></p>
+                                <button class="add-btn" aria-label="Добавить в корзину">+</button>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="images/7.jpg" alt="Зелёный чай">
+                            <div class="slide-info">
+                                <p>Зелёный чай и мята<br><strong>400 ₽</strong></p>
+                                <button class="add-btn" aria-label="Добавить в корзину">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-btn next" aria-label="Вперёд">&#10095;</button>
+            </div>
+
+            <!-- Точки-индикаторы -->
+            <div class="slider-dots">
+                <button class="dot active" aria-label="Слайд 1"></button>
+                <button class="dot" aria-label="Слайд 2"></button>
+                <button class="dot" aria-label="Слайд 3"></button>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 3: ИСТОРИЯ -->
+        <section id="history" class="s-3 reveal">
+            <div class="history-inner">
+                <div class="history-text">
+                    <div class="section-label">
+                        <span class="section-line"></span>
+                        <span>история</span>
+                    </div>
+                    <h2 class="history-title">Минимализм, созданный для повседневной жизни</h2>
+                    <p class="history-desc">
+                        MiMilo вдохновлен моим личным путем к минимализму.
+                        Я хотела избавиться от догадок о красоте и создать
+                        продуманный аксессуар для тела первой необходимости,
+                        который подойдет абсолютно всем типам кожи.
+                    </p>
+                    <div class="admin">
+                        <img src="images/Group 166.png" alt="Мила Милова">
+                        <div>
+                            <p class="admin-name">Мила Милова</p>
+                            <p class="admin-role">Создатель</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="history-images">
+                    <img class="big" src="images/11.jpg" alt="">
+                    <img class="mini" src="images/12.jpg" alt="">
+                    <img class="rose" src="images/Rose.svg" alt="">
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 4: ПРИНЦИПЫ -->
+        <section id="principles" class="s-4 reveal">
+            <div class="principles-grid">
+                <div class="principle">
+                    <img src="images/principle1.svg" alt="">
+                    <p>Не использую консервантов, SLES и прочего.
+                        Мыло можно использовать аллергикам и детям.
+                        Подходит для всех типов кожи.</p>
+                </div>
+                <div class="principle">
+                    <img src="images/principle2.svg" alt="">
+                    <p>Некоторые ингредиенты (масло какао, ши)
+                        самостоятельно мне не получить.
+                        Заказываю только у проверенных поставщиков.</p>
+                </div>
+                <div class="principle">
+                    <img src="images/principle3.svg" alt="">
+                    <p>Соблюдаю рецепты. Выверяю все до миллиграмов.
+                        Благодаря этому мыло очищает,
+                        не повреждая защитный барьер кожи.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 5: НАБОР СИЯНИЕ -->
+        <section id="radianceSet" class="s-5 reveal">
+            <div class="radiance-bg-text" aria-hidden="true">
+                <span>Сияние изнутри</span><br>
+                <span>Естественное свечение</span><br>
+                <span>Каждый день</span><br>
+                <span>Сияние для кожи</span>
+            </div>
+            <div class="radiance-card">
+                <img src="images/13.jpg" alt="Набор Сияние">
+                <div class="radiance-info">
+                    <p>Светящаяся, но естественная. Ежедневная порция сияния
+                        для кожи вместе с набором «Сияние» за <strong>999 ₽</strong></p>
+                    <a href="#order" class="btn-outline">Заказать</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 6: ИНСТАГРАМ -->
+        <section class="s-6 reveal">
+            <p class="insta-label">подписывайтесь на <strong><u>@Mimilo</u></strong></p>
+            <div class="insta-grid">
+                <img src="images/14.jpg" alt="">
+                <img src="images/15.jpg" alt="">
+                <img src="images/16.jpg" alt="">
+                <img src="images/17.jpg" alt="">
+                <img src="images/18.jpg" alt="">
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 7: ФОРМА ЗАКАЗА -->
+        <section id="order" class="s-7 reveal">
+            <div class="order-inner">
+                <div class="order-text">
+                    <p class="order-title">Осознанный уход наполненный любовью.</p>
+                    <p class="order-desc">Расскажите о ваших предпочтениях и я предложу
+                        вам возможные варианты составов под ваши задачи.
+                        Помогу подобрать мыло в подарок.</p>
+                </div>
+                <div class="order-form">
+                    <div class="input-wrap">
+                        <input type="text" placeholder="Имя" name="name" autocomplete="given-name">
+                    </div>
+                    <div class="input-wrap">
+                        <input type="tel" placeholder="Телефон" name="phone" autocomplete="tel">
+                    </div>
+                    <div class="checkboxes-row">
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="checkbox1">
+                            <span class="check-circle"></span>
+                            <span>Увлажнение</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="checkbox2">
+                            <span class="check-circle"></span>
+                            <span>Очищение</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="checkbox3">
+                            <span class="check-circle"></span>
+                            <span>Питание</span>
+                        </label>
+                    </div>
+                    <label class="checkbox-consent">
+                        <input type="checkbox" id="checkbox4">
+                        <span class="check-square"></span>
+                        <span>Даю согласие на обработку персональных данных</span>
+                    </label>
+                </div>
+            </div>
+            <button type="button" class="submit-btn">отправить</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <p class="footer-logo">MiMilo</p>
+                <p class="footer-sub">100% натуральное мыло ручной работы</p>
+                <p class="footer-copy">© MiMilo 2021</p>
+            </div>
+            <div class="footer-contact">
+                <p>г. Санкт-Петербург, 2 линия В.О., д.1</p>
+                <p>8 (951) 935-84-02</p>
+                <p>MiMilo@gmail.com</p>
+            </div>
+            <div class="footer-social">
+                <a href="https://vk.com/mimilo" target="_blank" rel="noopener" aria-label="VK">
+                    <img src="images/vk.svg" alt="VK">
+                </a>
+                <a href="https://youtube.com/@mimilo" target="_blank" rel="noopener" aria-label="YouTube">
+                    <img src="images/youtube.svg" alt="YouTube">
+                </a>
+                <a href="https://instagram.com/mimilo" target="_blank" rel="noopener" aria-label="Instagram">
+                    <img src="images/instagram.svg" alt="Instagram">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
